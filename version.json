@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "1.0.14",
+  "versionCode": 16,
+  "versionName": "1.0.15",
   "apkUrl": "https://github.com/OwakoSayi/gigzi-releases/releases/latest/download/gigzi-driver.apk",
-  "releaseNotes": "Better ride checker capabilities and better safety features",
+  "releaseNotes": "Better inDrive ride checker capabilities and better safety features",
   "forceUpdate": false,
   "minSupportedVersionCode": 14
 }
