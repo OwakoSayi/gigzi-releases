@@ -3,6 +3,6 @@
   "versionName": "1.0.16",
   "apkUrl": "https://github.com/OwakoSayi/gigzi-releases/releases/latest/download/gigzi-driver.apk",
   "releaseNotes": "Thank you for using GigZi,We're now on Playstore, Please get the Playstore version from our Website: moovertise.co.za/gigzi or WhatsApp: 0842253133 Even if you press UPDATE on this message this version of the app is no longer supported and we have since now moved to the playstore version, thank you so much for the support. Please reach out to our Whatsapp Support on istructions on how to get the Playstore Early Access version because it wont show up on playstore if you search for it, its still strictly by invite and since you have been a user of GigZi you atomatically qualify for that. THIS VERSION IS NO LONGER SUPPORTED EVEN IF YOU TAP UPDATE. talk to our Whatsapp support team to get the playstore version: 0842253133",
-  "forceUpdate": false,
+  "forceUpdate": true,
   "minSupportedVersionCode": 19
 }
